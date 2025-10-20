@@ -69,18 +69,6 @@ Tested 5 machine learning models:
 - `bank-full.csv` - Raw dataset
 - `README.md` - Project documentation
 
-## Requirements
-```python
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-imbalanced-learn (SMOTE)
-xgboost
-lightgbm
-```
-
 ## Usage
 1. Open the Jupyter notebook `Bank_Marketing_Final_Project_(1).ipynb`
 2. Run cells sequentially to reproduce the analysis
